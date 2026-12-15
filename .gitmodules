@@ -1,0 +1,3 @@
+[submodule "ComponentLibrary"]
+	path = ComponentLibrary
+	url = git@github.com:toastysmoke/ComponentLibrary.git
