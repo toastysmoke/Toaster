@@ -2305,6 +2305,14 @@
 		(uuid "1135d8d2-c513-4a04-8458-1244a1fecc67")
 	)
 	(no_connect
+		(at 247.65 91.44)
+		(uuid "19982ead-dbb4-43b7-a747-4093aad477bf")
+	)
+	(no_connect
+		(at 247.65 88.9)
+		(uuid "1deb6873-ddf6-4e03-89b1-1ad029ef6910")
+	)
+	(no_connect
 		(at 107.95 96.52)
 		(uuid "20800f9a-ba38-4350-b9b9-647709cfe585")
 	)
@@ -2409,16 +2417,6 @@
 			(type default)
 		)
 		(uuid "18295abf-c3f9-46b4-9bed-abc6daf76238")
-	)
-	(wire
-		(pts
-			(xy 237.49 91.44) (xy 247.65 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a7a2f15-6f33-48d6-a9f2-216e6d2d36f9")
 	)
 	(wire
 		(pts
@@ -2769,16 +2767,6 @@
 			(type default)
 		)
 		(uuid "e65ed071-dd74-4c62-ae73-48f3967e189d")
-	)
-	(wire
-		(pts
-			(xy 237.49 88.9) (xy 247.65 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec4154cb-f305-4163-98b0-b6ffdb7cc846")
 	)
 	(wire
 		(pts
@@ -3142,26 +3130,6 @@
 			"QAJTCCGEiIAEphBCCBGB/w+OIT0KQ2eJfAAAAABJRU5ErkJggg=="
 		)
 	)
-	(label "CC1"
-		(at 49.53 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "070bfe3a-46b4-4d80-a417-9cb95c7dafb3")
-	)
-	(label "CC2"
-		(at 49.53 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "19dbc10f-afb1-4ba8-a14a-719a72e91c27")
-	)
 	(label "CC2"
 		(at 77.47 88.9 180)
 		(effects
@@ -3202,16 +3170,6 @@
 		)
 		(uuid "7ce3df66-9b3a-4663-9f9b-2397b70459d7")
 	)
-	(label "USB_P"
-		(at 237.49 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "88416fd8-faa3-4f33-b00d-89674e62e1b3")
-	)
 	(label "USB_N"
 		(at 49.53 96.52 0)
 		(effects
@@ -3242,6 +3200,16 @@
 		)
 		(uuid "bbd62e07-4079-4798-8071-1c25b2a00d8c")
 	)
+	(label "CC1"
+		(at 49.53 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc41bf0c-496a-46c7-bc33-9402739c711b")
+	)
 	(label "USB_N"
 		(at 237.49 96.52 180)
 		(effects
@@ -3252,15 +3220,15 @@
 		)
 		(uuid "d4362c7d-ddec-4879-a2f5-64a325b61389")
 	)
-	(label "USB_N"
-		(at 237.49 91.44 180)
+	(label "CC2"
+		(at 49.53 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "e70adbf7-f458-4684-9f6d-3933d8d30d70")
+		(uuid "f367ee64-51a4-4ca6-851d-1b49f5947f11")
 	)
 	(label "USB_N"
 		(at 49.53 86.36 0)
@@ -3897,157 +3865,6 @@
 			(project "Rpi5Adapter"
 				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c"
 					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "complib:USBC1-AM-063")
-		(at 254 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4203992d-8fc9-4661-9710-ff83d24efb85")
-		(property "Reference" "USB2"
-			(at 267.97 92.0749 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USBC1-AM-063"
-			(at 267.97 94.6149 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "complib:USB-C-SMD_USBC1-AM-063"
-			(at 254 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C50305670.pdf"
-			(at 254 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 254 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "CHIN-BAN(勤本)"
-			(at 254 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "USBC1-AM-063"
-			(at 254 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C50305670"
-			(at 254 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B4A9"
-			(uuid "b5e621d7-0468-40dc-9a01-b3030f0f2757")
-		)
-		(pin "B1A12"
-			(uuid "404c3b4b-c478-464e-a3ed-b235137a0ae9")
-		)
-		(pin "A8"
-			(uuid "b2f177fa-7831-4eef-bceb-c8b0868389aa")
-		)
-		(pin "A7"
-			(uuid "fdc7d9c3-341d-4046-9f91-0c5dd935a3bb")
-		)
-		(pin "A6"
-			(uuid "0eb7fcbe-2977-4e5b-bc15-7103b9f1d05d")
-		)
-		(pin "A5"
-			(uuid "deee25f8-5b1f-4387-95b8-585ccecde734")
-		)
-		(pin "B6"
-			(uuid "17385b71-4962-4975-8802-96bc5c89296b")
-		)
-		(pin "B5"
-			(uuid "3b746e02-e90f-4356-91b5-9cae148b272c")
-		)
-		(pin "B8"
-			(uuid "060202fe-2cbd-4fb6-83e9-74524d6dc0e1")
-		)
-		(pin "A4B9"
-			(uuid "aaf6faaf-c249-4274-8e0f-02ad65c4843a")
-		)
-		(pin "A1B12"
-			(uuid "3d59ce24-a5cc-4a58-9ce8-7f9e83a07002")
-		)
-		(pin "2"
-			(uuid "8da76e79-c97f-4a9f-aafd-810ed0b20712")
-		)
-		(pin "1"
-			(uuid "3d9fe5a9-8173-491b-afc0-7a614cd58172")
-		)
-		(pin "B7"
-			(uuid "47316c77-cc8e-4a84-9a7a-ff021cadda12")
-		)
-		(instances
-			(project "Rpi5Adapter"
-				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c"
-					(reference "USB2")
 					(unit 1)
 				)
 			)
@@ -5275,6 +5092,157 @@
 			(project "Rpi5Adapter"
 				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "complib:USBC1-AM-063")
+		(at 254 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f64c3034-601d-4c81-89f2-f5e590146449")
+		(property "Reference" "USB2"
+			(at 267.97 92.0749 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USBC1-AM-063"
+			(at 267.97 94.6149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "complib:USB-C-SMD_USBC1-AM-063"
+			(at 254 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C50305670.pdf"
+			(at 254 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CHIN-BAN(勤本)"
+			(at 254 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBC1-AM-063"
+			(at 254 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C50305670"
+			(at 254 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A1B12"
+			(uuid "e25068a0-787f-4d04-9991-5e8c857adf5b")
+		)
+		(pin "A5"
+			(uuid "93b13594-e2c9-43c7-ad64-754909ffd507")
+		)
+		(pin "A4B9"
+			(uuid "dcbfc77b-3046-4ce0-a874-0fd21b19b33e")
+		)
+		(pin "B7"
+			(uuid "7772642d-d7b6-41df-9449-99831195b305")
+		)
+		(pin "B8"
+			(uuid "94a8ee70-2f4f-4fea-8645-2c89536de1e1")
+		)
+		(pin "1"
+			(uuid "1a2b04ee-3723-471c-ac55-f2a564a381ad")
+		)
+		(pin "2"
+			(uuid "f2b9e588-8924-4c19-adfc-a7a792255f11")
+		)
+		(pin "B6"
+			(uuid "cb9abdcb-8443-406e-858e-8aa91aadd034")
+		)
+		(pin "B5"
+			(uuid "ee31c160-f518-4876-9b49-e21214390e8e")
+		)
+		(pin "B4A9"
+			(uuid "8316427b-fd08-45a6-801e-245e38e1f11c")
+		)
+		(pin "B1A12"
+			(uuid "3d98b029-e509-4527-81ab-3f0b0468f088")
+		)
+		(pin "A8"
+			(uuid "64a9bfac-1b38-4952-a8ed-667e7fe9c60e")
+		)
+		(pin "A7"
+			(uuid "098bebe8-cd41-4c84-92da-696f6a1568f7")
+		)
+		(pin "A6"
+			(uuid "6ec800b0-2509-46e1-94cf-235e55b8a062")
+		)
+		(instances
+			(project "Rpi5Adapter"
+				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c"
+					(reference "USB2")
 					(unit 1)
 				)
 			)
