@@ -1261,22 +1261,10 @@
 		(uuid "02906876-bf48-4814-a695-71b240cec4b0")
 	)
 	(junction
-		(at 162.56 106.68)
+		(at 92.71 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "03bba90b-e53b-4f41-bc5b-b3ad60827018")
-	)
-	(junction
-		(at 92.71 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "167a7a18-43fd-4ab7-b050-0182acba5fdd")
-	)
-	(junction
-		(at 76.2 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "189eb0b8-cc60-4dbe-bc72-2ec1f64d3c6b")
+		(uuid "0a4d1e0f-4a56-4246-b2a8-02ec7e2c45fc")
 	)
 	(junction
 		(at 110.49 87.63)
@@ -1297,10 +1285,22 @@
 		(uuid "4042ab75-5ad7-4d4d-97c6-deaa93ab3ac0")
 	)
 	(junction
-		(at 76.2 95.25)
+		(at 76.2 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "602d9662-2246-4dda-b716-55d9c039cb26")
+		(uuid "4fee56c9-2f26-48c7-b5f1-38ee69da9c26")
+	)
+	(junction
+		(at 92.71 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5aa153b4-b1c0-47f3-b071-74d9c99f9251")
+	)
+	(junction
+		(at 59.69 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62e0edaf-da0d-42b3-83ee-5a2f95fe0233")
 	)
 	(junction
 		(at 231.14 77.47)
@@ -1357,16 +1357,16 @@
 		(uuid "a1292246-404a-407b-9cf4-201e8f35c6f9")
 	)
 	(junction
-		(at 59.69 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a594d333-3a91-414b-ba8a-59a26c0ee3a8")
-	)
-	(junction
 		(at 162.56 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6780c6e-1095-4687-b678-05ac6eed11ac")
+	)
+	(junction
+		(at 59.69 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adfc0566-15fc-4f4c-a285-69f4362dd4aa")
 	)
 	(junction
 		(at 250.19 80.01)
@@ -1381,16 +1381,16 @@
 		(uuid "c0ec13b7-83c2-4a61-afd9-5d993a3f376c")
 	)
 	(junction
-		(at 92.71 95.25)
+		(at 162.56 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e2643e87-1be1-480e-a805-0fe0079ca15a")
+		(uuid "d07549fd-0c4a-48dc-82f9-9dd6db1890a9")
 	)
 	(junction
-		(at 59.69 87.63)
+		(at 76.2 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e721629f-a9e6-4018-a3e0-3bff4a04ed06")
+		(uuid "dbe16568-0fe5-406b-8087-2194bdd105d3")
 	)
 	(no_connect
 		(at 180.34 74.93)
@@ -1425,6 +1425,16 @@
 			(type default)
 		)
 		(uuid "1382b6ca-86c3-4386-9c29-2b1818595386")
+	)
+	(wire
+		(pts
+			(xy 92.71 87.63) (xy 110.49 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1878650b-9983-451f-9996-76660b3a071a")
 	)
 	(wire
 		(pts
@@ -1478,7 +1488,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 87.63) (xy 110.49 87.63)
+			(xy 36.83 87.63) (xy 92.71 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1668,16 +1678,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 87.63) (xy 92.71 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2f23d21-5891-48d5-abf3-60e7e5e96825")
-	)
-	(wire
-		(pts
 			(xy 127 69.85) (xy 127 85.09)
 		)
 		(stroke
@@ -1845,99 +1845,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 76.2 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0dcc72ca-a987-4976-9aba-f1990580c319")
-		(property "Reference" "C4"
-			(at 80.01 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF/25V"
-			(at 80.01 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 77.1652 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 76.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C386077"
-			(at 76.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f553ecf1-1533-4553-b289-5fc47f0ea825")
-		)
-		(pin "1"
-			(uuid "a3507832-0f9d-4c80-8d1a-78a3d44082ae")
-		)
-		(instances
-			(project "Rpi5Adapter"
-				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 231.14 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -2024,6 +1931,99 @@
 			(project "Rpi5Adapter"
 				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 92.71 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1250c651-f5bd-4cf8-a089-86960cd4fdff")
+		(property "Reference" "C5"
+			(at 96.52 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF/50V"
+			(at 96.52 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 93.6752 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7432769"
+			(at 92.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d3e8d45c-c03b-4bbd-bc72-dcf959fbca30")
+		)
+		(pin "1"
+			(uuid "356c5894-4195-4877-a758-390f14a7ee1d")
+		)
+		(instances
+			(project "Rpi5Adapter"
+				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -2117,6 +2117,192 @@
 			(project "Rpi5Adapter"
 				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 76.2 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2235088a-ec43-41ce-a406-fea4ade3656c")
+		(property "Reference" "C4"
+			(at 80.01 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF/50V"
+			(at 80.01 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 77.1652 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7432769"
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "76e6394a-4bc4-4adb-9a66-b4f6ce6f8fd5")
+		)
+		(pin "1"
+			(uuid "e40f67a6-f5b3-4d18-8505-b2050697d6b2")
+		)
+		(instances
+			(project "Rpi5Adapter"
+				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 59.69 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "235c29d0-e3fe-427c-bdc1-5a42e73fea31")
+		(property "Reference" "C3"
+			(at 63.5 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF/50V"
+			(at 63.5 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 60.6552 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7432769"
+			(at 59.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c3de499-33f5-43b4-b31b-677be2875f02")
+		)
+		(pin "1"
+			(uuid "35becad3-1c3d-4189-9e9e-c1afd752b95e")
+		)
+		(instances
+			(project "Rpi5Adapter"
+				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -2487,99 +2673,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 162.56 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e5f220a-fd98-4b9c-bc64-70a3b35e9357")
-		(property "Reference" "C7"
-			(at 166.37 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF/25V"
-			(at 166.37 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 163.5252 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 162.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C7467112"
-			(at 162.56 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "083a2c1d-0852-4b40-b475-ecd38726539c")
-		)
-		(pin "1"
-			(uuid "87b77bd8-5ea4-412b-8389-b816fa06cace")
-		)
-		(instances
-			(project "Rpi5Adapter"
-				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 176.53 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -2751,7 +2844,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 91.44 0)
+		(at 162.56 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2760,9 +2853,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "72eddf8b-8e2e-485f-ac56-4365d7bafd6b")
-		(property "Reference" "C3"
-			(at 63.5 90.1699 0)
+		(uuid "648d5056-97ca-4a83-ad17-184d3f5a2428")
+		(property "Reference" "C7"
+			(at 166.37 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2772,8 +2865,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF/25V"
-			(at 63.5 92.7099 0)
+		(property "Value" "4.7nF/50V"
+			(at 166.37 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2784,7 +2877,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 60.6552 95.25 0)
+			(at 163.5252 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +2888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 91.44 0)
+			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,7 +2899,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 59.69 91.44 0)
+			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2816,8 +2909,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C386077"
-			(at 59.69 91.44 0)
+		(property "LCSC Part" "C106208"
+			(at 162.56 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2826,17 +2919,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "d1a3e3fa-1159-4d17-9761-163d3a64153d")
 		)
 		(pin "1"
-			(uuid "1e31ed5f-0696-4d3e-9b79-51c85677987f")
+			(uuid "a5b364a3-238a-46f6-993d-bad8319730f5")
+		)
+		(pin "2"
+			(uuid "11f9b587-1d4d-44f5-9182-9f6f364222f2")
 		)
 		(instances
 			(project "Rpi5Adapter"
 				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
-					(reference "C3")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3527,99 +3620,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 92.71 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d4cf60bb-d800-4eaa-8090-8d53745af7f6")
-		(property "Reference" "C5"
-			(at 96.52 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF/25V"
-			(at 96.52 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 93.6752 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C386077"
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "807bffb0-ac08-415f-b7a5-b511dc3f254c")
-		)
-		(pin "1"
-			(uuid "658c49b6-d9a8-49b1-8e16-8297a1107345")
-		)
-		(instances
-			(project "Rpi5Adapter"
-				(path "/d40077ad-b883-45d4-bfa3-656803ad7d1c/8d0bc2bd-e40d-4f15-bdd2-113507597791"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 262.89 69.85 270)
 		(unit 1)
@@ -4078,7 +4078,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF/25V"
+		(property "Value" "2.2uF/50V"
 			(at 46.99 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +4089,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.1452 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4122,7 +4122,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C386077"
+		(property "LCSC Part" "C7432769"
 			(at 43.18 91.44 0)
 			(hide yes)
 			(show_name no)

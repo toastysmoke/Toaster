@@ -1,0 +1,3305 @@
+(export
+	(version "E")
+	(design
+		(source "/home/phakin/Desktop/Toaster/Rpi5Adapter/Rpi5Adapter.kicad_sch")
+		(date "2026-12-27T03:05:05")
+		(tool "Eeschema 10.0.8-1.fc44")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Rpi5Adapter.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/Buck/")
+			(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "buck.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "1uF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C90540")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C90540")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a24a944-009b-45af-998f-6f6844cdc5de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "6.8kR")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C2907055")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2907055")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b21ab714-6ab4-445e-aa77-2281f96af9f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "17.4kR")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C2930069")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2930069")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a633a405-59ce-4e64-9a5c-3f4ec4a9c40b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "31.6kR")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C2933196")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2933196")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2ea95c1e-5e7d-4b9c-b898-33833694ba75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "64.9kR")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C2960807")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2960807")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "be08bd36-afc3-46e9-9aec-b9dc5b8e1ffe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "TA-3516-A1")
+			(footprint "complib:SW-SMD_6P-L11.2-W2.7-P1.50-EH5.0")
+			(datasheet "https://lcsc.com/product-detail/Toggle-Switches_Yuandi-TA-3516-A1_C514000.html")
+			(fields
+				(field
+					(name "Manufacturer") "Yuandi(元迪)")
+				(field
+					(name "MPN") "TA-3516-A1")
+				(field
+					(name "LCSC Part") "C514000")
+				(field
+					(name "Footprint") "complib:SW-SMD_6P-L11.2-W2.7-P1.50-EH5.0")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Toggle-Switches_Yuandi-TA-3516-A1_C514000.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "TA-3516-A1")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yuandi(元迪)")
+			)
+			(property
+				(name "MPN")
+				(value "TA-3516-A1")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C514000")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Slide Switches")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "080b41ac-a83e-4dd7-b6ad-6d4101f70a2e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "0")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "CH224A")
+			(footprint "complib:ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP")
+			(datasheet "https://www.lcsc.com/datasheet/C42459160.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "WCH(沁恒)")
+				(field
+					(name "MPN") "CH224A")
+				(field
+					(name "LCSC Part") "C42459160")
+				(field
+					(name "Footprint") "complib:ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C42459160.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "CH224A")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "WCH(沁恒)")
+			)
+			(property
+				(name "MPN")
+				(value "CH224A")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C42459160")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2a2caa82-b36a-4566-a06e-f4ad625597ac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "USB1")
+			(value "TYPE-C16PIN")
+			(footprint "complib:USB-C-SMD_TYPE-C16PIN")
+			(datasheet "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html")
+			(fields
+				(field
+					(name "Manufacturer") "SHOU HAN(首韩)")
+				(field
+					(name "MPN") "TYPE-C16PIN")
+				(field
+					(name "LCSC Part") "C393939")
+				(field
+					(name "Footprint") "complib:USB-C-SMD_TYPE-C16PIN")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "TYPE-C16PIN")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN(首韩)")
+			)
+			(property
+				(name "MPN")
+				(value "TYPE-C16PIN")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393939")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "USB Connectors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bcf45036-064a-4849-af59-97546983f658")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1B12")
+						)
+						(pin
+							(num "A4B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "B4A9")
+						)
+						(pin
+							(num "B1A12")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "USB2")
+			(value "USBC1-AM-063")
+			(footprint "complib:USB-C-SMD_USBC1-AM-063")
+			(datasheet "https://www.lcsc.com/datasheet/C50305670.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "CHIN-BAN(勤本)")
+				(field
+					(name "MPN") "USBC1-AM-063")
+				(field
+					(name "LCSC Part") "C50305670")
+				(field
+					(name "Footprint") "complib:USB-C-SMD_USBC1-AM-063")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C50305670.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "USBC1-AM-063")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CHIN-BAN(勤本)")
+			)
+			(property
+				(name "MPN")
+				(value "USBC1-AM-063")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C50305670")
+			)
+			(property
+				(name "Sheetname")
+				(value "Rpi5Adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Rpi5Adapter.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f64c3034-601d-4c81-89f2-f5e590146449")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "B1A12")
+						)
+						(pin
+							(num "B4A9")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "A4B9")
+						)
+						(pin
+							(num "A1B12")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C7432769")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7432769")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "fad67eeb-44b7-4887-b0de-2f34afc6ad57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C7432769")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7432769")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "235c29d0-e3fe-427c-bdc1-5a42e73fea31")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C7432769")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7432769")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "2235088a-ec43-41ce-a406-fea4ade3656c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C7432769")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7432769")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "1250c651-f5bd-4cf8-a089-86960cd4fdff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100nF/16V")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C5137487")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C5137487")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "3b3346b4-2f65-4e71-8dc6-22378bc55d90")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "4.7nF/50V")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C106208")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C106208")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "648d5056-97ca-4a83-ad17-184d3f5a2428")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "47pF/50V")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C60137")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C60137")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "409f1dbd-a3af-4b54-8787-41529ffaf36d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "47uF/10V")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C5448950")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C5448950")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "e7e3ef60-d912-4ca9-b874-d525fd7b7672")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "47uF/10V")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C5448950")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C5448950")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "011cb141-b885-4d64-867f-2920d029b6a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "47uF/10V")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "LCSC Part") "C5448950")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C5448950")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "0f4dbcc3-f644-45d3-b2bc-789472c9e866")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "B560C")
+			(footprint "Diode_SMD:D_SMC")
+			(description "Diode")
+			(fields
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "LCSC Part") "C85100")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "Sim.Device")
+				(value "D")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C85100")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "9876165c-2529-4ce9-95af-542a4fcbc480")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "7.2uH")
+			(footprint "complib:IND-SMD_3P-L12.5-W12.5-BL-1")
+			(datasheet "https://www.lcsc.com/datasheet/C5361014.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "COILMX(迈翔科技)")
+				(field
+					(name "MPN") "MTM1350-7R2M")
+				(field
+					(name "LCSC Part") "C5361014")
+				(field
+					(name "Footprint") "complib:IND-SMD_3P-L12.5-W12.5-BL-1")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C5361014.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "MTM1350-7R2M")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "COILMX(迈翔科技)")
+			)
+			(property
+				(name "MPN")
+				(value "MTM1350-7R2M")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C5361014")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Power Inductors")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "29818565-feac-473b-9401-a78a21715085")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "442kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C48533794")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C48533794")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "94f71c8a-9e93-4f7e-a101-ff9159d0507e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "90.9kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C26989")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C26989")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "e485d958-0ae0-49ac-b089-898684054bc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "243kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C43249")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C43249")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "181f1fd7-19ee-4e60-8f2a-f1845ef445b5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "16.9kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C25858")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25858")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "80a4a88d-d100-4e9e-8600-3ad0e0fe2907")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "53.6kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C53398")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C53398")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "ee7002aa-86fe-4cfe-81cf-0fbd9e658ebc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10.2kR")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "LCSC Part") "C11660")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C11660")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "bc3bfae2-5ccd-4c74-907e-b1c4db445476")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TPS54560BDDAR")
+			(footprint "complib:POWERPAD-SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP")
+			(datasheet "https://www.lcsc.com/datasheet/C1850354.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "TI(德州仪器)")
+				(field
+					(name "MPN") "TPS54560BDDAR")
+				(field
+					(name "LCSC Part") "C1850354")
+				(field
+					(name "Footprint") "complib:POWERPAD-SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C1850354.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "complib")
+				(part "TPS54560BDDAR")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TI(德州仪器)")
+			)
+			(property
+				(name "MPN")
+				(value "TPS54560BDDAR")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C1850354")
+			)
+			(property
+				(name "Sheetname")
+				(value "Buck")
+			)
+			(property
+				(name "Sheetfile")
+				(value "buck.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "DC-DC Converters")
+			)
+			(sheetpath
+				(names "/Buck/")
+				(tstamps "/8d0bc2bd-e40d-4f15-bdd2-113507597791/")
+			)
+			(tstamps "c201ccff-d225-428c-938d-150eb07557e9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D")
+			(description "Diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "CH224A")
+			(docs "https://www.lcsc.com/datasheet/C42459160.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CH224A")
+				(field
+					(name "Footprint") "complib:ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C42459160.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "WCH(沁恒)")
+				(field
+					(name "MPN") "CH224A")
+				(field
+					(name "LCSC Part") "C42459160")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VHV")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "CFG2/SCL")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "CFG3/SDA")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "DP")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "DM")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "CC2")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "CC1")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "VBUS")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "CFG1")
+					(type "unspecified")
+				)
+				(pin
+					(num "10")
+					(name "PG")
+					(type "unspecified")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "MTM1350-7R2M")
+			(docs "https://www.lcsc.com/datasheet/C5361014.pdf")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "MTM1350-7R2M")
+				(field
+					(name "Footprint") "complib:IND-SMD_3P-L12.5-W12.5-BL-1")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C5361014.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "COILMX(迈翔科技)")
+				(field
+					(name "MPN") "MTM1350-7R2M")
+				(field
+					(name "LCSC Part") "C5361014")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "NC")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "TA-3516-A1")
+			(docs "https://lcsc.com/product-detail/Toggle-Switches_Yuandi-TA-3516-A1_C514000.html")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "TA-3516-A1")
+				(field
+					(name "Footprint") "complib:SW-SMD_6P-L11.2-W2.7-P1.50-EH5.0")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Toggle-Switches_Yuandi-TA-3516-A1_C514000.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Yuandi(元迪)")
+				(field
+					(name "MPN") "TA-3516-A1")
+				(field
+					(name "LCSC Part") "C514000")
+			)
+			(pins
+				(pin
+					(num "0")
+					(name "0")
+					(type "unspecified")
+				)
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "TPS54560BDDAR")
+			(docs "https://www.lcsc.com/datasheet/C1850354.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS54560BDDAR")
+				(field
+					(name "Footprint") "complib:POWERPAD-SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C1850354.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "TI(德州仪器)")
+				(field
+					(name "MPN") "TPS54560BDDAR")
+				(field
+					(name "LCSC Part") "C1850354")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "BOOT")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "VIN")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "RT/CLK")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "FB")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "COMP")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "SW")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "EP")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "TYPE-C16PIN")
+			(docs "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html")
+			(fields
+				(field
+					(name "Reference") "USB")
+				(field
+					(name "Value") "TYPE-C16PIN")
+				(field
+					(name "Footprint") "complib:USB-C-SMD_TYPE-C16PIN")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "SHOU HAN(首韩)")
+				(field
+					(name "MPN") "TYPE-C16PIN")
+				(field
+					(name "LCSC Part") "C393939")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SHELL")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "SHELL")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "SHELL")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "SHELL")
+					(type "unspecified")
+				)
+				(pin
+					(num "A1B12")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "A4B9")
+					(name "VBUS")
+					(type "unspecified")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A6")
+					(name "DP1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A7")
+					(name "DN1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "unspecified")
+				)
+				(pin
+					(num "B1A12")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "B4A9")
+					(name "VBUS")
+					(type "unspecified")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B6")
+					(name "DP2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B7")
+					(name "DN2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "complib")
+			(part "USBC1-AM-063")
+			(docs "https://www.lcsc.com/datasheet/C50305670.pdf")
+			(fields
+				(field
+					(name "Reference") "USB")
+				(field
+					(name "Value") "USBC1-AM-063")
+				(field
+					(name "Footprint") "complib:USB-C-SMD_USBC1-AM-063")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C50305670.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "CHIN-BAN(勤本)")
+				(field
+					(name "MPN") "USBC1-AM-063")
+				(field
+					(name "LCSC Part") "C50305670")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "A1B12")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "A4B9")
+					(name "VBUS")
+					(type "unspecified")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A6")
+					(name "DP1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A7")
+					(name "DN1")
+					(type "unspecified")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "unspecified")
+				)
+				(pin
+					(num "B1A12")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "B4A9")
+					(name "VBUS")
+					(type "unspecified")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B6")
+					(name "DP2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B7")
+					(name "DN2")
+					(type "unspecified")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "unspecified")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "complib")
+			(uri "${COMPLIB_DIR}/complib.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Power,Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "USB2")
+				(pin "A4B9")
+				(pinfunction "VBUS_A4B9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "B4A9")
+				(pinfunction "VBUS_B4A9")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "2")
+			(name "/Buck/FB")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "FB_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "3")
+			(name "/CC1")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "CC1_7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "4")
+			(name "/CC2")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "CC2_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CFG1")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "CFG1_9")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "6")
+			(name "/USB_N")
+			(class "90R Impedance,Default")
+			(node
+				(ref "USB1")
+				(pin "A7")
+				(pinfunction "DN1_A7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "B7")
+				(pinfunction "DN2_B7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "B7")
+				(pinfunction "DN2_B7")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "7")
+			(name "/USB_P")
+			(class "90R Impedance,Default")
+			(node
+				(ref "USB1")
+				(pin "A6")
+				(pinfunction "DP1_A6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "B6")
+				(pinfunction "DP2_B6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "A6")
+				(pinfunction "DP1_A6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "8")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "0")
+				(pinfunction "0_0")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "SW1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "SW1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "SW1")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "EP_9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "1")
+				(pinfunction "SHELL_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "2")
+				(pinfunction "SHELL_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "3")
+				(pinfunction "SHELL_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "4")
+				(pinfunction "SHELL_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "A1B12")
+				(pinfunction "GND_A1B12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "B1A12")
+				(pinfunction "GND_B1A12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "A1B12")
+				(pinfunction "GND_A1B12")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB2")
+				(pin "B1A12")
+				(pinfunction "GND_B1A12")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(C7-Pad1)")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(D1-K)")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "SW_8")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(R1-Pad2)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(R2-Pad2)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(R3-Pad1)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(U2-BOOT)")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "BOOT_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(U2-COMP)")
+			(class "Default")
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "COMP_6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(U2-EN)")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(U2-RT{slash}CLK)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "RT/CLK_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "18")
+			(name "VBUS")
+			(class "Power,Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "VHV_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "VBUS_8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "A4B9")
+				(pinfunction "VBUS_A4B9")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "USB1")
+				(pin "B4A9")
+				(pinfunction "VBUS_B4A9")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(L1-NC-Pad3)")
+			(class "Default")
+			(node
+				(ref "L1")
+				(pin "3")
+				(pinfunction "NC_3")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(U1-CFG2{slash}SCL-Pad2)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "CFG2/SCL_2")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U1-CFG3{slash}SDA-Pad3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "CFG3/SDA_3")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(U1-DM-Pad5)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "DM_5")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(U1-DP-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "DP_4")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(U1-PG-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "PG_10")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(USB1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "USB1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(USB1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "USB1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(USB2-CC1-PadA5)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(USB2-CC2-PadB5)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(USB2-DN1-PadA7)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "A7")
+				(pinfunction "DN1_A7")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(USB2-DP2-PadB6)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "B6")
+				(pinfunction "DP2_B6")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(USB2-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(USB2-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "USB2")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "unspecified+no_connect")
+			)
+		)
+	)
+)
