@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "d40077ad-b883-45d4-bfa3-656803ad7d1c")
 	(paper "A4")
+	(title_block
+		(title "Rpi5Adapter")
+		(date "2026-12-27")
+		(rev "1")
+		(comment 1 "Adapter to pull 25W from higher voltage to Rpi5")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -2305,10 +2311,6 @@
 		(uuid "1135d8d2-c513-4a04-8458-1244a1fecc67")
 	)
 	(no_connect
-		(at 247.65 91.44)
-		(uuid "19982ead-dbb4-43b7-a747-4093aad477bf")
-	)
-	(no_connect
 		(at 247.65 88.9)
 		(uuid "1deb6873-ddf6-4e03-89b1-1ad029ef6910")
 	)
@@ -2339,6 +2341,10 @@
 	(no_connect
 		(at 77.47 99.06)
 		(uuid "c5d990a9-c2e8-4c5f-a74b-40fb51fdd5db")
+	)
+	(no_connect
+		(at 247.65 96.52)
+		(uuid "d9b1e68a-e62b-4b71-81df-afad35f182af")
 	)
 	(no_connect
 		(at 107.95 88.9)
@@ -2437,16 +2443,6 @@
 			(type default)
 		)
 		(uuid "23e142bc-52f3-4c79-8551-c9b39cf9f919")
-	)
-	(wire
-		(pts
-			(xy 237.49 96.52) (xy 247.65 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25911fcb-df96-47e8-aba4-ee2be299f049")
 	)
 	(wire
 		(pts
@@ -2677,6 +2673,16 @@
 			(type default)
 		)
 		(uuid "931f5071-2598-4eff-840a-14c1ebff63dc")
+	)
+	(wire
+		(pts
+			(xy 237.49 91.44) (xy 247.65 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f1fb01e-7fb9-4810-8089-02b73d1a6310")
 	)
 	(wire
 		(pts
@@ -3211,14 +3217,14 @@
 		(uuid "cc41bf0c-496a-46c7-bc33-9402739c711b")
 	)
 	(label "USB_N"
-		(at 237.49 96.52 180)
+		(at 237.49 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "d4362c7d-ddec-4879-a2f5-64a325b61389")
+		(uuid "ed25f908-b1c7-43df-bc2b-8446d07506d6")
 	)
 	(label "CC2"
 		(at 49.53 81.28 0)
